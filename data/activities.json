@@ -1,6 +1,25 @@
 {
-  "count": 388,
+  "count": 389,
   "activities": [
+    {
+      "id": "21167882075",
+      "source": "strava",
+      "name": "Morning Weight Training",
+      "sport": "WeightTraining",
+      "is_run": false,
+      "start_date": "2026-11-29T10:24:10",
+      "date": "2026-11-29",
+      "distance_mi": 0.0,
+      "moving_time_s": 1464,
+      "elapsed_time_s": 1464,
+      "pace_min_per_mi": null,
+      "avg_hr": 79.7,
+      "max_hr": 118.0,
+      "elev_gain_ft": 0.0,
+      "avg_speed_mph": 0.0,
+      "suffer_score": null,
+      "workout_type": 30
+    },
     {
       "id": "21158848063",
       "source": "strava",
