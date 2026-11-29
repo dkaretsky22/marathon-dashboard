@@ -1,6 +1,25 @@
 {
-  "count": 387,
+  "count": 388,
   "activities": [
+    {
+      "id": "21158848063",
+      "source": "strava",
+      "name": "This could not have been a smart idea",
+      "sport": "Run",
+      "is_run": true,
+      "start_date": "2026-11-28T15:43:55",
+      "date": "2026-11-28",
+      "distance_mi": 8.0,
+      "moving_time_s": 4620,
+      "elapsed_time_s": 4620,
+      "pace_min_per_mi": 9.62,
+      "avg_hr": 156.4,
+      "max_hr": 177.0,
+      "elev_gain_ft": 396.0,
+      "avg_speed_mph": 6.24,
+      "suffer_score": null,
+      "workout_type": null
+    },
     {
       "id": "21136495019",
       "source": "strava",
