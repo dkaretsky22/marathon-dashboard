@@ -1,6 +1,25 @@
 {
-  "count": 393,
+  "count": 394,
   "activities": [
+    {
+      "id": "21191627202",
+      "source": "strava",
+      "name": "Still sick - speed work",
+      "sport": "Run",
+      "is_run": true,
+      "start_date": "2026-12-01T11:52:56",
+      "date": "2026-12-01",
+      "distance_mi": 5.17,
+      "moving_time_s": 2510,
+      "elapsed_time_s": 2518,
+      "pace_min_per_mi": 8.09,
+      "avg_hr": 164.9,
+      "max_hr": 185.0,
+      "elev_gain_ft": 61.4,
+      "avg_speed_mph": 7.41,
+      "suffer_score": null,
+      "workout_type": 0
+    },
     {
       "id": "21182237485",
       "source": "strava",
