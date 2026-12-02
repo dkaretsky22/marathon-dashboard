@@ -1,6 +1,25 @@
 {
-  "count": 394,
+  "count": 395,
   "activities": [
+    {
+      "id": "21195377785",
+      "source": "strava",
+      "name": "Afternoon Weight Training",
+      "sport": "WeightTraining",
+      "is_run": false,
+      "start_date": "2026-12-01T17:36:12",
+      "date": "2026-12-01",
+      "distance_mi": 0.0,
+      "moving_time_s": 756,
+      "elapsed_time_s": 756,
+      "pace_min_per_mi": null,
+      "avg_hr": 128.3,
+      "max_hr": 158.0,
+      "elev_gain_ft": 0.0,
+      "avg_speed_mph": 0.0,
+      "suffer_score": null,
+      "workout_type": 30
+    },
     {
       "id": "21191627202",
       "source": "strava",
