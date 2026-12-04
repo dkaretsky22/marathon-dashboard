@@ -1,6 +1,25 @@
 {
-  "count": 397,
+  "count": 398,
   "activities": [
+    {
+      "id": "21218460076",
+      "source": "strava",
+      "name": "Probably a lil too fast for what this was supposed to be",
+      "sport": "Run",
+      "is_run": true,
+      "start_date": "2026-12-03T14:33:07",
+      "date": "2026-12-03",
+      "distance_mi": 4.0,
+      "moving_time_s": 2168,
+      "elapsed_time_s": 2177,
+      "pace_min_per_mi": 9.02,
+      "avg_hr": 154.3,
+      "max_hr": 175.0,
+      "elev_gain_ft": 50.5,
+      "avg_speed_mph": 6.65,
+      "suffer_score": null,
+      "workout_type": 0
+    },
     {
       "id": "21216816589",
       "source": "strava",
