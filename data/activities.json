@@ -1,6 +1,25 @@
 {
-  "count": 398,
+  "count": 399,
   "activities": [
+    {
+      "id": "21241773239",
+      "source": "strava",
+      "name": "Genuinely miserable, I need water",
+      "sport": "Run",
+      "is_run": true,
+      "start_date": "2026-12-05T13:07:50",
+      "date": "2026-12-05",
+      "distance_mi": 10.0,
+      "moving_time_s": 5611,
+      "elapsed_time_s": 5850,
+      "pace_min_per_mi": 9.35,
+      "avg_hr": 160.0,
+      "max_hr": 183.0,
+      "elev_gain_ft": 204.4,
+      "avg_speed_mph": 6.42,
+      "suffer_score": null,
+      "workout_type": null
+    },
     {
       "id": "21218460076",
       "source": "strava",
