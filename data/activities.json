@@ -1,6 +1,25 @@
 {
-  "count": 403,
+  "count": 404,
   "activities": [
+    {
+      "id": "21278520621",
+      "source": "strava",
+      "name": "Afternoon Run",
+      "sport": "Run",
+      "is_run": true,
+      "start_date": "2026-12-08T15:35:23",
+      "date": "2026-12-08",
+      "distance_mi": 6.0,
+      "moving_time_s": 2950,
+      "elapsed_time_s": 2950,
+      "pace_min_per_mi": 8.19,
+      "avg_hr": 164.4,
+      "max_hr": 180.0,
+      "elev_gain_ft": 0.0,
+      "avg_speed_mph": 7.33,
+      "suffer_score": null,
+      "workout_type": 0
+    },
     {
       "id": "21266629463",
       "source": "strava",
