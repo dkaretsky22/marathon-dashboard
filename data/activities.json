@@ -1,6 +1,25 @@
 {
-  "count": 404,
+  "count": 405,
   "activities": [
+    {
+      "id": "21281216577",
+      "source": "strava",
+      "name": "Very quick legs",
+      "sport": "WeightTraining",
+      "is_run": false,
+      "start_date": "2026-12-08T21:42:52",
+      "date": "2026-12-08",
+      "distance_mi": 0.0,
+      "moving_time_s": 1143,
+      "elapsed_time_s": 1143,
+      "pace_min_per_mi": null,
+      "avg_hr": 99.6,
+      "max_hr": 140.0,
+      "elev_gain_ft": 0.0,
+      "avg_speed_mph": 0.0,
+      "suffer_score": null,
+      "workout_type": 30
+    },
     {
       "id": "21278520621",
       "source": "strava",
