@@ -1,6 +1,25 @@
 {
-  "count": 409,
+  "count": 410,
   "activities": [
+    {
+      "id": "21310762257",
+      "source": "strava",
+      "name": "Morning Run",
+      "sport": "Run",
+      "is_run": true,
+      "start_date": "2026-12-11T10:40:17",
+      "date": "2026-12-11",
+      "distance_mi": 13.11,
+      "moving_time_s": 7114,
+      "elapsed_time_s": 7141,
+      "pace_min_per_mi": 9.04,
+      "avg_hr": 155.1,
+      "max_hr": 179.0,
+      "elev_gain_ft": 233.9,
+      "avg_speed_mph": 6.63,
+      "suffer_score": null,
+      "workout_type": null
+    },
     {
       "id": "21302392806",
       "source": "strava",
