@@ -1,6 +1,25 @@
 {
-  "count": 420,
+  "count": 421,
   "activities": [
+    {
+      "id": "21402291838",
+      "source": "strava",
+      "name": "Lunch Run",
+      "sport": "Run",
+      "is_run": true,
+      "start_date": "2026-12-19T12:42:53",
+      "date": "2026-12-19",
+      "distance_mi": 11.01,
+      "moving_time_s": 6012,
+      "elapsed_time_s": 6385,
+      "pace_min_per_mi": 9.1,
+      "avg_hr": 154.1,
+      "max_hr": 179.0,
+      "elev_gain_ft": 615.8,
+      "avg_speed_mph": 6.59,
+      "suffer_score": null,
+      "workout_type": 0
+    },
     {
       "id": "21394470831",
       "source": "strava",
