@@ -1,10 +1,29 @@
 {
-  "count": 424,
+  "count": 425,
   "activities": [
+    {
+      "id": "21425467397",
+      "source": "strava",
+      "name": "Forgot to turn my watch off",
+      "sport": "WeightTraining",
+      "is_run": false,
+      "start_date": "2026-12-21T16:05:09",
+      "date": "2026-12-21",
+      "distance_mi": 0.0,
+      "moving_time_s": 4924,
+      "elapsed_time_s": 4924,
+      "pace_min_per_mi": null,
+      "avg_hr": 89.8,
+      "max_hr": 140.0,
+      "elev_gain_ft": 0.0,
+      "avg_speed_mph": 0.0,
+      "suffer_score": null,
+      "workout_type": 30
+    },
     {
       "id": "21422859691",
       "source": "strava",
-      "name": "Lunch Run",
+      "name": "Feelin good - tmr speed",
       "sport": "Run",
       "is_run": true,
       "start_date": "2026-12-21T12:07:17",
@@ -18,7 +37,7 @@
       "elev_gain_ft": 232.0,
       "avg_speed_mph": 6.68,
       "suffer_score": null,
-      "workout_type": null
+      "workout_type": 0
     },
     {
       "id": "21416327461",
