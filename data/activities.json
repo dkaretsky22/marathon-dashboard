@@ -1,6 +1,25 @@
 {
-  "count": 425,
+  "count": 426,
   "activities": [
+    {
+      "id": "21439041066",
+      "source": "strava",
+      "name": "1 warmup - 5 MP (8:34) - 1 cool down",
+      "sport": "Run",
+      "is_run": true,
+      "start_date": "2026-12-22T21:07:47",
+      "date": "2026-12-22",
+      "distance_mi": 7.0,
+      "moving_time_s": 3687,
+      "elapsed_time_s": 3687,
+      "pace_min_per_mi": 8.78,
+      "avg_hr": 147.9,
+      "max_hr": 162.0,
+      "elev_gain_ft": 0.0,
+      "avg_speed_mph": 6.83,
+      "suffer_score": null,
+      "workout_type": 0
+    },
     {
       "id": "21425467397",
       "source": "strava",
