@@ -1,6 +1,25 @@
 {
-  "count": 431,
+  "count": 432,
   "activities": [
+    {
+      "id": "21477960405",
+      "source": "strava",
+      "name": "lol",
+      "sport": "Run",
+      "is_run": true,
+      "start_date": "2026-12-26T13:31:46",
+      "date": "2026-12-26",
+      "distance_mi": 16.01,
+      "moving_time_s": 8708,
+      "elapsed_time_s": 8790,
+      "pace_min_per_mi": 9.07,
+      "avg_hr": 150.4,
+      "max_hr": 172.0,
+      "elev_gain_ft": 939.0,
+      "avg_speed_mph": 6.62,
+      "suffer_score": null,
+      "workout_type": 0
+    },
     {
       "id": "21459003570",
       "source": "strava",
